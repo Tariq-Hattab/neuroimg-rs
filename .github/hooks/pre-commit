@@ -1,0 +1,7 @@
+#!/bin/sh
+# SPDX-FileCopyrightText: 2026 Tariq Hattab
+# SPDX-FileContributor: Tariq Hattab
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+set -eu
+exec python scripts/check.py --clippy-only

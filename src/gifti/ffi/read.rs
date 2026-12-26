@@ -28,9 +28,10 @@ impl GiftiFile {
         unsafe {
             check_status(neuroimg_gifti_triangles(self.as_ptr(), values.as_mut_ptr()))?;
         }
-        values
-            .chunks_exact(3)
-            .map(|p| Ok([to_usize(p[0])?, to_usize(p[1])?, to_usize(p[2])?]))
+        let (triangles, _) = values.as_chunks::<3>();
+        triangles
+            .iter()
+            .map(|&[a, b, c]| Ok([to_usize(a)?, to_usize(b)?, to_usize(c)?]))
             .collect()
     }
 

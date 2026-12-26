@@ -83,11 +83,12 @@ impl CiftiFile {
                         }
                         BrainModelKind::Surface { vertex_count }
                     } else {
-                        for p in coordinates.chunks_exact(3) {
+                        let (voxels, _) = coordinates.as_chunks::<3>();
+                        for &[x, y, z] in voxels {
                             grayordinates.push(Grayordinate::Voxel([
-                                to_usize(p[0])?,
-                                to_usize(p[1])?,
-                                to_usize(p[2])?,
+                                to_usize(x)?,
+                                to_usize(y)?,
+                                to_usize(z)?,
                             ]));
                         }
                         BrainModelKind::Voxels

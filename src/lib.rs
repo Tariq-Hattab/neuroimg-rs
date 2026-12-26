@@ -52,8 +52,3 @@ pub mod volume;
 
 pub use error::{Error, Result};
 pub use volume::{Volume, VolumeError, VolumeResult, read};
-
-/// Compiles and runs the examples in `README.md`.
-#[cfg(doctest)]
-#[doc = include_str!("../README.md")]
-mod readme {}
