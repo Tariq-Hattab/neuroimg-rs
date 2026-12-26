@@ -8,7 +8,7 @@ authors = ["Tariq Hattab"]
 license = "(MIT OR Apache-2.0) AND BSD-2-Clause"
 keywords = ["neuroimaging", "nifti", "cifti", "gifti", "nrrd"]
 categories = ["science", "parser-implementations"]
-publish = false
+publish = ["crates-io"]
 include = [
     "/build.rs",
     "/build/**",

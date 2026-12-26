@@ -3,10 +3,8 @@
 [![Rust 1.95+](https://img.shields.io/badge/Rust-1.95%2B-b7410e)](Cargo.toml)
 [![Checks](https://github.com/Tariq-Hattab/neuroimg-rs/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Tariq-Hattab/neuroimg-rs/actions/workflows/checks.yml)
 [![License](https://img.shields.io/badge/license-%28MIT%20OR%20Apache--2.0%29%20AND%20BSD--2--Clause-blue)](#license)
-<!--
 [![crates.io](https://img.shields.io/crates/v/neuroimg.svg)](https://crates.io/crates/neuroimg)
 [![docs.rs](https://docs.rs/neuroimg/badge.svg)](https://docs.rs/neuroimg)
--->
 
 `neuroimg` is a Rust library for brain image volumes, cortical surfaces and dense matrices.
 
