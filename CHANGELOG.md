@@ -2,18 +2,6 @@
 
 ## 0.1.0 (2026-12-26)
 
-
-### Added
-
-* initial implementation of neuroimg ([400eebc](https://github.com/Tariq-Hattab/neuroimg-rs/commit/400eebc2eedb702045e57bca879217f4f6780c6e))
-
-
-### Fixed
-
-* Clippy and CI checks ([9039ced](https://github.com/Tariq-Hattab/neuroimg-rs/commit/9039ced8b9003dc3e39f1508b4cfef99ce9cb532))
-
-## [Unreleased]
-
 ### Added
 
 - Detect and read NIfTI-1, NIfTI-2, FreeSurfer (`.mgh`, `.mgz`), Nearly Raw Raster Data
