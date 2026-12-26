@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.1](https://github.com/Tariq-Hattab/neuroimg-rs/compare/v0.1.0...v0.1.1) (2026-12-26)
+
+
+### Added
+
+* initial implementation of neuroimg ([d8b0916](https://github.com/Tariq-Hattab/neuroimg-rs/commit/d8b09168791232b71ff7d03fcb8e67d0a08e0f37))
+
+
+### Fixed
+
+* Clippy and CI checks ([cc29f88](https://github.com/Tariq-Hattab/neuroimg-rs/commit/cc29f881cb638a8a26cbf7bb8e50158d010ddd27))
+
 ## 0.1.0 (2026-12-26)
 
 ### Added
