@@ -1,0 +1,8 @@
+/target/
+/.deps/
+/tmp/
+/todo/
+/.ruff_cache/
+__pycache__/
+*.py[cod]
+/.venv/

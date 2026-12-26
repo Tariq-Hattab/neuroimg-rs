@@ -1,0 +1,9 @@
+# "Conformance" leaves the check unstated. Say what runs and what it
+# confirms (each format writes the volume and reads back the same voxels).
+extends: existence
+message: "Conformance '%s': say what the check runs and what it confirms."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:non)?conform(?:ance|ances|ant|ing)\b'

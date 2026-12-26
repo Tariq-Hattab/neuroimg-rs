@@ -1,0 +1,18 @@
+# Product and format names, which doc comments write without backticks.
+# The first entry keeps Clippy's own list.
+doc-valid-idents = [
+    "..",
+    "CIFTI",
+    "CMake",
+    "CiftiLib",
+    "FreeSurfer",
+    "GIFTI",
+    "ITK",
+    "MetaIO",
+    "MetaImage",
+    "NIfTI",
+    "NiBabel",
+    "NiftiIO",
+    "SimpleITK",
+    "pugixml",
+]

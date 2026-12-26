@@ -1,0 +1,9 @@
+# Adapted from hdf5-pure .vale/styles/Hdf5Pure/Dash.yml (MIT OR Apache-2.0).
+# No em dash and no middle dot anywhere. An en dash only inside a numeric range.
+extends: existence
+message: "Dash or separator '%s': use a colon, a comma, parentheses or a new sentence. An en dash only in a numeric range."
+level: error
+nonword: true
+tokens:
+  - '[—―═·]'
+  - '(?<!\w)–|–(?!\w)'

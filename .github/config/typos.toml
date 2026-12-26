@@ -1,0 +1,10 @@
+# Spelling terms and upstream identifiers used by this project.
+[files]
+extend-exclude = ["target/**", ".deps/**", "tmp/**", "todo/**", ".ruff_cache/**", ".git/**", "**/Cargo.lock", ".github/vale/**", "third-party/**"]
+
+[default.extend-words]
+
+# The POSIX O_WRONLY file-open flag.
+wronly = "wronly"
+# The flate2 crate.
+flate = "flate"

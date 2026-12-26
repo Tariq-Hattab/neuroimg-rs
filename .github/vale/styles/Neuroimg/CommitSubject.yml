@@ -1,0 +1,10 @@
+# Conventional Commits: type(scope)!: lowercase description.
+# An optional trailing "[skip ci]" is allowed. No trailing period.
+extends: existence
+message: "Commit subject '%s': write 'type(scope): description' with type feat, fix, docs, refactor, chore, test, perf, build, ci, style or revert, a lowercase description and no trailing period."
+level: error
+scope: raw
+nonword: true
+tokens:
+  - '\A(?!(?:feat|fix|docs|refactor|chore|test|perf|build|ci|style|revert)(?:\([a-z0-9][a-z0-9_,./-]*\))?!?: [a-z0-9`])[^\n]*'
+  - '\A[^\n]*\.(?:\s*\[skip ci\])?(?:\n|\z)'

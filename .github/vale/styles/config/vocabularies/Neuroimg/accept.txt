@@ -1,0 +1,35 @@
+# Words that the Vale spelling check accepts. Each line is a case-sensitive
+# regular expression. Put function names, variables and commands in backticks,
+# where no spelling check runs.
+
+# Imaging terms
+Connectome
+[Gg]rayordinates?
+[Nn]euroimaging
+[Pp]arcellated
+[Pp]ointsets?
+[Qq]form
+[Ss]form
+Talairach
+[Vv]oxels?
+
+# Formats, libraries, tools, companies and authors
+Agilent
+Clippy
+CMake
+gifti_clib
+Glasser
+gzip
+ITK's
+neuroimg
+nifti_clib
+pugixml
+pynrrd
+[Rr]ustdoc
+[Rr]ustfmt
+zlib
+
+# Software terms
+camelCase
+[Mm]utex
+[Tt]oolchains?

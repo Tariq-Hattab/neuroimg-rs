@@ -1,0 +1,9 @@
+# "Smoke test" leaves the check unstated. Name the check
+# (read example4d.nii.gz).
+extends: existence
+message: "Smoke '%s': say what the check runs and what it confirms."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bsmoke\b'

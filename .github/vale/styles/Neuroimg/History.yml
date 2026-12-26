@@ -1,0 +1,25 @@
+# Comments say what the code does in the present tense. They never tell the
+# story of how the code changed.
+# Plain "was", "were" and "now" are not matched. They often describe the same run.
+extends: existence
+message: "'%s' describes history. Say what the code does in the present tense."
+level: error
+ignorecase: true
+tokens:
+  - no longer
+  - previously
+  - originally
+  - formerly
+  - historically
+  - anymore
+  - any more
+  - in the past
+  - until now
+  - "(?:is|are) now \\w+ed"
+  - "now (?:does|do|is|are|has|have|uses|returns|checks|takes|accepts|rejects|refuses|reads|writes|calls|runs|fails|works|handles|keeps|stores|supports|needs|lets|gives|holds)"
+  - used to be
+  - "(?:it|they|this|that|we|which|who|code) used to"
+  - "(?:was|were) (?:fixed|introduced|deprecated|rewritten|refactored|broken|buggy)"
+  - "(?:it|this|that|which|they|we|code) never \\w+ed"
+  - "would(?: not|n't)? have"
+  - "this (?:fix|commit)"

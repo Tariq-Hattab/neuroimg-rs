@@ -1,0 +1,11 @@
+Test images: dcm_qa, Chris Rorden and contributors.
+Source: https://github.com/neurolabusc/dcm_qa
+Revision: a7461b3512a1e8ba56405676d7abd13799d683a0
+
+Repository license: BSD 2-Clause (dcm-qa-bsd-2-clause.txt).
+The publication of the dataset authors also states an option for image reuse
+under Creative Commons Attribution 4.0 (CC BY 4.0):
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12241320/
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+The test files are copied without modification.

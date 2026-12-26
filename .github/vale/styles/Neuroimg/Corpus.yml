@@ -1,0 +1,10 @@
+# "Corpus" leaves the data unstated. Name the datasets (the nibabel
+# test files) or say test data.
+extends: existence
+message: "Corpus '%s': name the datasets, or say test data."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bcorpus\b'
+  - '\bcorpora\b'

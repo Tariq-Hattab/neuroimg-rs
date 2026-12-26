@@ -1,0 +1,16 @@
+# Copied from hdf5-pure .vale/styles/Hdf5Pure/Contrastive.yml (MIT OR Apache-2.0).
+# A sentence states the current behavior on its own, never against a
+# historical or hypothetical alternative.
+extends: existence
+message: "Contrastive '%s': state the current behavior without the alternative."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\brather\s+than\b'
+  - '\binstead\s+of\b'
+  - '\bas\s+opposed\s+to\b'
+  # Rewordings that keep the same contrast.
+  - '\bin\s+(?:place|lieu)\s+of\b'
+  - ',\s+not\b'
+  - '\bnot\s+(?:only|just|merely)\b'

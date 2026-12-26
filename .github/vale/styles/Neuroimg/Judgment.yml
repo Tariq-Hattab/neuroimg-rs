@@ -1,0 +1,13 @@
+# Copied from hdf5-pure .vale/styles/Hdf5Pure/Judgment.yml (MIT OR Apache-2.0).
+# State mechanical behavior as a rule, such as "retried once".
+extends: existence
+message: "Judgment '%s': state the rule literally."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bworth\s+(?:a|an|one|the|its)\b'
+  - '\bdeserves?\b'
+  - '\bearns?\b'
+  - '\bis\s+happy\s+(?:with|to)\b'
+  - '\btrusts?\b'

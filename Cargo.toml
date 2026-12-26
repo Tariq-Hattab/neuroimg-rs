@@ -1,0 +1,61 @@
+[package]
+name = "neuroimg"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Reads and writes NIfTI volumes, GIFTI surfaces and dense CIFTI matrices. Reads MGH, NRRD and MetaImage volumes."
+authors = ["Tariq Hattab"]
+license = "(MIT OR Apache-2.0) AND BSD-2-Clause"
+keywords = ["neuroimaging", "nifti", "cifti", "gifti", "nrrd"]
+categories = ["science", "parser-implementations"]
+publish = false
+include = [
+    "/build.rs",
+    "/build/**",
+    "/src/**",
+    "/tests/**",
+    "/test_data/**",
+    "/LICENSES/**",
+    "/REUSE.toml",
+    "/third-party/**",
+    "/.github/vale/LICENSE-THIRD-PARTY.txt",
+    "/CHANGELOG.md",
+    "/README.md",
+    "/.github/CONTRIBUTING.md",
+    "/.github/NOTICE.md",
+]
+readme = "README.md"
+repository = "https://github.com/Tariq-Hattab/neuroimg-rs"
+documentation = "https://docs.rs/neuroimg"
+
+[dependencies]
+cap-std = "4.0.3"
+libz-sys = { version = "1.1.33", features = ["static"] }
+bzip2 = "0.6"
+flate2 = "1.1"
+serde = { version = "1.0.181", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+serde_json = { version = "1", features = ["float_roundtrip"] }
+tempfile = "3.27"
+sha2 = "0.10"
+
+[build-dependencies]
+cc = "1"
+cmake = "0.1"
+
+[lints.rust]
+missing_docs = "warn"
+
+[lints.clippy]
+doc_markdown = "warn"
+missing_errors_doc = "warn"
+missing_panics_doc = "warn"
+too_long_first_doc_paragraph = "warn"
+undocumented_unsafe_blocks = "warn"
+
+[lints.rustdoc]
+missing_crate_level_docs = "warn"
+private_intra_doc_links = "warn"
+unescaped_backticks = "warn"

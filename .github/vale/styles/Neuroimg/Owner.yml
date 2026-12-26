@@ -1,0 +1,9 @@
+# "Owner" and "owns" give code a person's role: say what the code does
+# (writes, reads, checks, holds, decides).
+extends: existence
+message: "Owner '%s': say what the code does (writes, reads, checks, holds, decides)."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bown(?:er|ers|ership|s|ed|ing)\b'
