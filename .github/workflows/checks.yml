@@ -45,6 +45,7 @@ jobs:
       - name: Scan commit history
         run: gitleaks git --redact --no-banner --log-opts="--all"
   licenses:
+    name: REUSE
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -56,6 +57,7 @@ jobs:
       - run: python -m pip install "reuse[charset-normalizer]==6.3.0"
       - run: python -m reuse --no-multiprocessing lint
   checks:
+    name: ${{ matrix.os == 'ubuntu-latest' && 'Ubuntu' || matrix.os == 'macos-latest' && 'macOS' || 'Windows' }} / Rust ${{ matrix.toolchain }}
     strategy:
       fail-fast: false
       matrix:

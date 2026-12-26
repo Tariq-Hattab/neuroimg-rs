@@ -19,6 +19,7 @@ import subprocess
 import sys
 import time
 import uuid
+from collections import deque
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +28,11 @@ ROOT = Path(__file__).resolve().parent.parent
 def main() -> int:
     parser = argparse.ArgumentParser(
         description=(__doc__ or "").strip("#\n").partition("\n")[0]
+    )
+    parser.add_argument(
+        "--clippy-only",
+        action="store_true",
+        help="run only the Clippy check",
     )
     parser.add_argument(
         "--offline",
@@ -109,6 +115,8 @@ def main() -> int:
         )
 
     env = os.environ.copy()
+    if args.clippy_only:
+        commands = [item for item in commands if item[0] == "clippy"]
     env["CLIPPY_CONF_DIR"] = str(ROOT / ".github/config")
     env["RUSTDOCFLAGS"] = (env.get("RUSTDOCFLAGS", "") + " -D warnings").strip()
     results = []
@@ -146,6 +154,16 @@ def main() -> int:
             json.dumps(summary, indent=2), encoding="utf-8"
         )
         if code:
+            for stream in ("stdout", "stderr"):
+                with (report / f"{name}.{stream}.log").open(
+                    encoding="utf-8", errors="replace"
+                ) as log:
+                    sys.stderr.writelines(deque(log, maxlen=120))
+            if name == "prose" and (report / "prose.json").is_file():
+                for alert in json.loads(
+                    (report / "prose.json").read_text(encoding="utf-8")
+                )["alerts"][:50]:
+                    print(alert, file=sys.stderr)
             print(f"{name} failed; reports: {report}", file=sys.stderr)
             return code if 0 < code < 256 else 1
     print(f"Checks passed; reports: {report}")

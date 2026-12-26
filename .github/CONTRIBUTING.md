@@ -27,6 +27,14 @@ python -m pip install clang-format==21.1.7 "reuse[charset-normalizer]==6.3.0"
 
 ### Before submitting
 
+Enable the pre-commit hook to run Clippy before each commit.
+
+```sh
+git config --local core.hooksPath .github/hooks
+```
+
+Run the full checks before opening a pull request.
+
 ```sh
 python scripts/check.py
 python scripts/prose_lint.py links
