@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2026 Tariq Hattab
+# SPDX-FileContributor: Tariq Hattab
+# SPDX-License-Identifier: MIT OR Apache-2.0
+name: Spelling
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  # This job checks doc strings and comments against .github/config/spellcheck.toml.
+  spelling:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y hunspell-en-us libclang-dev
+          cargo install --locked cargo-spellcheck --version 0.15.7
+      - run: cargo spellcheck --cfg .github/config/spellcheck.toml check --checkers hunspell --code 1

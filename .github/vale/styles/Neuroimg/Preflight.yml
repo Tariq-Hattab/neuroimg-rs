@@ -1,0 +1,9 @@
+# "Preflight" is aviation jargon. Say what the check confirms (the config
+# loads, the tools are present, the output folder can be written).
+extends: existence
+message: "Preflight '%s': say what the check confirms."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bpre-?flights?\b'

@@ -1,0 +1,751 @@
+{
+  "purpose": "Public volume files for the neuroimaging volume readers, pinned by SHA-256, with values from independent readers.",
+  "sources": [
+    {
+      "project": "nibabel",
+      "repository": "https://github.com/nipy/nibabel",
+      "revision": "fdacbf05c15f06125a481c3345a5de55a32f9ba2",
+      "license": "MIT",
+      "license_record": {
+        "path": "licenses/nibabel-copying.txt",
+        "sha256": "2f5832c8927a624c354726050ecd555c0aeb811431725f76e7c03dd811138428"
+      },
+      "files": [
+        {
+          "path": "nibabel/tests/data/anatomical.nii",
+          "vendorPath": "vendor/volume/nibabel/anatomical.nii",
+          "sha256": "1c089f37b6597a38bb4157a1e1b3f7f13f1bc9d4e7a8cfdfaf91d85cd8f66594",
+          "bytes": 68002,
+          "role": "volume",
+          "expected": {
+            "dims": [
+              33,
+              41,
+              25
+            ],
+            "elementType": "int16",
+            "spacing": [
+              2.0,
+              2.0,
+              2.0
+            ],
+            "affine": [
+              [
+                -2.0,
+                0.0,
+                0.0,
+                32.0
+              ],
+              [
+                0.0,
+                2.0,
+                0.0,
+                -40.0
+              ],
+              [
+                0.0,
+                0.0,
+                2.0,
+                -16.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "voxelCount": 33825,
+            "voxelSha256": "ea4d957803aa68ef9ecba80026c8c03747c5eff9a644983d5405b5bace6dd014",
+            "format": "nifti-1",
+            "textHex": {
+              "descrip": "73706d202d203344206e6f726d616c697a6564",
+              "aux_file": "",
+              "intent_name": "",
+              "magic": "6e2b31",
+              "db_name": "",
+              "data_type": ""
+            },
+            "sformCode": 2,
+            "qformCode": 2,
+            "sclSlope": null,
+            "extensionCodes": []
+          }
+        },
+        {
+          "path": "nibabel/tests/data/example4d.nii.gz",
+          "vendorPath": "vendor/volume/nibabel/example4d.nii.gz",
+          "sha256": "42097dfbab9d2a036b41ae5c97a359591cf2cf5c3f8dc6ca6455c0b8a7f22696",
+          "bytes": 346451,
+          "role": "volume",
+          "expected": {
+            "dims": [
+              128,
+              96,
+              24,
+              2
+            ],
+            "elementType": "int16",
+            "spacing": [
+              2.0,
+              2.0,
+              2.1999990940093994,
+              2000.0
+            ],
+            "affine": [
+              [
+                -2.0,
+                6.714715653593746e-19,
+                9.081024511081715e-18,
+                117.8551025390625
+              ],
+              [
+                -6.714715653593746e-19,
+                1.9737114906311035,
+                -0.35552823543548584,
+                -35.72294235229492
+              ],
+              [
+                8.25548088896093e-18,
+                0.3232076168060303,
+                2.171081781387329,
+                -7.248798370361328
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "voxelCount": 589824,
+            "voxelSha256": "1271c717c47a53b35967fba5c9f80c7e9bc93455586f138464020291b8c78943",
+            "format": "nifti-1",
+            "textHex": {
+              "descrip": "46534c332e33002076322e3235204e496654492d312053696e676c652066696c6520666f726d6174",
+              "aux_file": "",
+              "intent_name": "",
+              "magic": "6e2b31",
+              "db_name": "",
+              "data_type": ""
+            },
+            "sformCode": 1,
+            "qformCode": 1,
+            "sclSlope": null,
+            "extensionCodes": [
+              6,
+              6
+            ]
+          }
+        },
+        {
+          "path": "nibabel/tests/data/example_nifti2.nii.gz",
+          "vendorPath": "vendor/volume/nibabel/example_nifti2.nii.gz",
+          "sha256": "a53e59e70eb0d8275a4fe347422a89551aee92d0eb1137a3444b1932a28c3fe2",
+          "bytes": 21160,
+          "role": "volume",
+          "expected": {
+            "dims": [
+              32,
+              20,
+              12,
+              2
+            ],
+            "elementType": "int16",
+            "spacing": [
+              2.0,
+              2.0,
+              2.1999990940093994,
+              2000.0
+            ],
+            "affine": [
+              [
+                -2.0,
+                6.714715653593746e-19,
+                9.081024511081715e-18,
+                117.8551025390625
+              ],
+              [
+                -6.714715653593746e-19,
+                1.9737114906311035,
+                -0.35552823543548584,
+                -35.72294235229492
+              ],
+              [
+                8.25548088896093e-18,
+                0.3232076168060303,
+                2.171081781387329,
+                -7.248798370361328
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "voxelCount": 15360,
+            "voxelSha256": "b7ea11150141e5f1324ca21a3255dd2e492e5a08dfc44ea5a3cfcb9d989a821d",
+            "format": "nifti-2",
+            "textHex": {
+              "descrip": "46534c332e33002076322e3235204e496654492d312053696e676c652066696c6520666f726d6174",
+              "aux_file": "",
+              "intent_name": "",
+              "magic": "6e2b32"
+            },
+            "sformCode": 1,
+            "qformCode": 1,
+            "sclSlope": null,
+            "extensionCodes": [
+              6,
+              6
+            ]
+          }
+        },
+        {
+          "path": "nibabel/tests/data/test.mgz",
+          "vendorPath": "vendor/volume/nibabel/test.mgz",
+          "sha256": "ee0d09022fa30dca0c16959a769893141122fe8c04b19708e2264576d2b7a6e9",
+          "bytes": 680,
+          "role": "volume",
+          "expected": {
+            "dims": [
+              3,
+              4,
+              5,
+              2
+            ],
+            "elementType": "float32",
+            "spacing": [
+              1.0,
+              1.0,
+              1.0,
+              2.0
+            ],
+            "affine": [
+              [
+                1.0,
+                2.0,
+                3.0,
+                -13.0
+              ],
+              [
+                2.0,
+                3.0,
+                1.0,
+                -11.5
+              ],
+              [
+                3.0,
+                1.0,
+                2.0,
+                -11.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "voxelCount": 120,
+            "voxelSha256": "305abd440792eac27ec25f2a5d4ac0021cf84ca51689cf0856a02b3f5b36cff3",
+            "format": "mgh"
+          }
+        }
+      ]
+    },
+    {
+      "project": "pynrrd",
+      "repository": "https://github.com/mhe/pynrrd",
+      "revision": "f74ce848afc1ff7b12c8e57b5789d692f21d908b",
+      "license": "MIT",
+      "license_record": {
+        "path": "licenses/pynrrd-license.txt",
+        "sha256": "ffd6d4e8cc10d43875c2e37e7ab8e289d83e990f780fc706f521baff0ef3b7c7"
+      },
+      "files": [
+        {
+          "path": "nrrd/tests/data/BallBinary30x30x30.nrrd",
+          "vendorPath": "vendor/volume/pynrrd/BallBinary30x30x30.nrrd",
+          "sha256": "ddb5614e1902d76535eefdeb4dcadc63469fc0cd8d62c3d5a96ebd506e621909",
+          "bytes": 54296,
+          "role": "volume",
+          "expected": {
+            "format": "nrrd",
+            "dims": [
+              30,
+              30,
+              30
+            ],
+            "elementType": "int16",
+            "fields": {
+              "type": "short",
+              "dimension": 3,
+              "space": "left-posterior-superior",
+              "sizes": [
+                30,
+                30,
+                30
+              ],
+              "space directions": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "kinds": [
+                "domain",
+                "domain",
+                "domain"
+              ],
+              "endian": "little",
+              "encoding": "raw",
+              "space origin": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "voxelCount": 27000,
+            "voxelSha256": "c39821471df13b687030044c137e44d78c6edde43f02198fbef38100d816c96c"
+          }
+        },
+        {
+          "path": "nrrd/tests/data/BallBinary30x30x30_gz.nrrd",
+          "vendorPath": "vendor/volume/pynrrd/BallBinary30x30x30_gz.nrrd",
+          "sha256": "eb8482379f6c05d1d5023a534f4f6107b2202fd0d6bbaf8e4d4a41d28cd53cae",
+          "bytes": 1535,
+          "role": "volume",
+          "expected": {
+            "format": "nrrd",
+            "dims": [
+              30,
+              30,
+              30
+            ],
+            "elementType": "int16",
+            "fields": {
+              "type": "short",
+              "dimension": 3,
+              "space": "left-posterior-superior",
+              "sizes": [
+                30,
+                30,
+                30
+              ],
+              "space directions": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "kinds": [
+                "domain",
+                "domain",
+                "domain"
+              ],
+              "endian": "little",
+              "encoding": "gzip",
+              "space origin": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "voxelCount": 27000,
+            "voxelSha256": "c39821471df13b687030044c137e44d78c6edde43f02198fbef38100d816c96c"
+          }
+        },
+        {
+          "path": "nrrd/tests/data/BallBinary30x30x30_bz2.nrrd",
+          "vendorPath": "vendor/volume/pynrrd/BallBinary30x30x30_bz2.nrrd",
+          "sha256": "4c7b636d3e9e7cdc0d07d6c56ce24a87316772df936fd1cc3341d517543274c8",
+          "bytes": 670,
+          "role": "volume",
+          "expected": {
+            "format": "nrrd",
+            "dims": [
+              30,
+              30,
+              30
+            ],
+            "elementType": "int16",
+            "fields": {
+              "type": "short",
+              "dimension": 3,
+              "space": "left-posterior-superior",
+              "sizes": [
+                30,
+                30,
+                30
+              ],
+              "space directions": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "kinds": [
+                "domain",
+                "domain",
+                "domain"
+              ],
+              "endian": "little",
+              "encoding": "bzip2",
+              "space origin": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "voxelCount": 27000,
+            "voxelSha256": "c39821471df13b687030044c137e44d78c6edde43f02198fbef38100d816c96c"
+          }
+        },
+        {
+          "path": "nrrd/tests/data/BallBinary30x30x30.nhdr",
+          "vendorPath": "vendor/volume/pynrrd/BallBinary30x30x30.nhdr",
+          "sha256": "ba83a218c7fa607aa77f275e94c439e608150e0315d5595e6773fbb29cf1d47b",
+          "bytes": 329,
+          "role": "volume",
+          "expected": {
+            "format": "nrrd",
+            "dims": [
+              30,
+              30,
+              30
+            ],
+            "elementType": "int16",
+            "fields": {
+              "type": "short",
+              "dimension": 3,
+              "space": "left-posterior-superior",
+              "sizes": [
+                30,
+                30,
+                30
+              ],
+              "space directions": [
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "kinds": [
+                "domain",
+                "domain",
+                "domain"
+              ],
+              "endian": "little",
+              "encoding": "raw",
+              "space origin": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "data file": "BallBinary30x30x30.raw"
+            },
+            "voxelCount": 27000,
+            "voxelSha256": "c39821471df13b687030044c137e44d78c6edde43f02198fbef38100d816c96c"
+          }
+        },
+        {
+          "path": "nrrd/tests/data/BallBinary30x30x30.raw",
+          "vendorPath": "vendor/volume/pynrrd/BallBinary30x30x30.raw",
+          "sha256": "283a970d9df9586bf9c7f44175cbf60a845a3991c12a53a120113f1e1c0e8eac",
+          "bytes": 54000,
+          "role": "data"
+        },
+        {
+          "path": "nrrd/tests/data/test2d_ascii.nrrd",
+          "vendorPath": "vendor/volume/pynrrd/test2d_ascii.nrrd",
+          "sha256": "6d102d06e96bb2efc98e5ffa8adcb2bbec3bc1064216840e0393895d72b0ff5f",
+          "bytes": 288,
+          "role": "volume",
+          "expected": {
+            "format": "nrrd",
+            "dims": [
+              3,
+              9
+            ],
+            "elementType": "uint16",
+            "fields": {
+              "type": "unsigned short",
+              "dimension": 2,
+              "sizes": [
+                3,
+                9
+              ],
+              "spacings": [
+                1.0458,
+                2.0
+              ],
+              "kinds": [
+                "domain",
+                "domain"
+              ],
+              "encoding": "ASCII"
+            },
+            "voxelCount": 27,
+            "voxelSha256": "fbd528a8373d52396b29df5659e296215f4295d736d0c239984c155644ea3a12"
+          }
+        },
+        {
+          "path": "nrrd/tests/data/test_customFields.nrrd",
+          "vendorPath": "vendor/volume/pynrrd/test_customFields.nrrd",
+          "sha256": "9d3f4b175b6d1fc135fb49fa265003e3a6bfe2c407049c995bcf982d3b6ba630",
+          "bytes": 625,
+          "role": "volume",
+          "expected": {
+            "format": "nrrd",
+            "dims": [
+              27
+            ],
+            "elementType": "uint8",
+            "fields": {
+              "type": "unsigned char",
+              "dimension": 1,
+              "sizes": [
+                27
+              ],
+              "spacings": [
+                1.0458
+              ],
+              "kinds": [
+                "domain"
+              ],
+              "encoding": "ASCII",
+              "int": "24",
+              "double": "25.5566",
+              "string": "This is a long string of information that is important.",
+              "int list": "1 2 3 4 5 100",
+              "double list": "0.2 0.502 0.8",
+              "string list": "words are split by space in list",
+              "int vector": "(100, 200, -300)",
+              "double vector": "(100.5,200.3,-300.99)",
+              "int matrix": "(1,0,0) (0,1,0) (0,0,1)",
+              "double matrix": "(1.2,0.3,0) (0,1.5,0) (0,-0.55,1.6)"
+            },
+            "voxelCount": 27,
+            "voxelSha256": "fbd528a8373d52396b29df5659e296215f4295d736d0c239984c155644ea3a12"
+          }
+        }
+      ]
+    },
+    {
+      "project": "itk",
+      "repository": "https://github.com/InsightSoftwareConsortium/ITK",
+      "revision": "139140c558f19d54317cbd4e0a1e29faae5cac04",
+      "license": "Apache-2.0",
+      "license_record": {
+        "path": "licenses/itk-license.txt",
+        "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+      },
+      "files": [
+        {
+          "path": "Examples/Data/CorpusCallosumMeanShape.mha",
+          "vendorPath": "vendor/volume/itk/CorpusCallosumMeanShape.mha",
+          "sha256": "824e3d255bf366b495120bcd0acceda1d06e4792c4b3434f7e143157733d7adb",
+          "bytes": 6736,
+          "role": "volume",
+          "expected": {
+            "format": "metaimage",
+            "dims": [
+              58,
+              31
+            ],
+            "elementType": "float32",
+            "spacing": [
+              2.0,
+              2.0
+            ],
+            "origin": [
+              -57.5,
+              -30.5
+            ],
+            "direction": [
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "voxelCount": 1798,
+            "voxelSha256": "920cc7629befb22d54f616d2766f82b043d3897801b17efeb726ea4d661a34f8"
+          }
+        },
+        {
+          "path": "Examples/Data/BrainProtonDensity3Slices.mha",
+          "vendorPath": "vendor/volume/itk/BrainProtonDensity3Slices.mha",
+          "sha256": "d8007e84c4a9e84d93ef9201e59c5c56f155d253e9963b4d4c5092bc3f3a248d",
+          "bytes": 159,
+          "role": "volume",
+          "expected": {
+            "format": "metaimage",
+            "dims": [
+              181,
+              217,
+              3
+            ],
+            "elementType": "uint8",
+            "spacing": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "origin": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "direction": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "voxelCount": 117831,
+            "voxelSha256": "664ba8ea4113b1aad92c072c85bcade3db326d5444fc3f688c34c5d7e5338a20"
+          }
+        },
+        {
+          "path": "Examples/Data/BrainProtonDensity3Slices.raw",
+          "vendorPath": "vendor/volume/itk/BrainProtonDensity3Slices.raw",
+          "sha256": "0d4b4675aaa5820b446f621ff2094eca590d7a6a37c60ea8ba44a5178ee98925",
+          "bytes": 117831,
+          "role": "data"
+        }
+      ]
+    },
+    {
+      "project": "dcm_qa",
+      "repository": "https://github.com/neurolabusc/dcm_qa",
+      "revision": "a7461b3512a1e8ba56405676d7abd13799d683a0",
+      "license": "BSD-2-Clause; see licenses/dcm-qa-image-attribution.txt for the image terms",
+      "license_record": {
+        "path": "licenses/dcm-qa-bsd-2-clause.txt",
+        "sha256": "61100876e6dafa36987d5878a70af642f0c6e7574240c165e6b6be6ae7b40ebd"
+      },
+      "files": [
+        {
+          "path": "In/Orientation/ax/axasc35/6_ax_asc_35sl.nii",
+          "vendorPath": "vendor/volume/dcm_qa/6_ax_asc_35sl.nii",
+          "sha256": "feec2b2529eb5300f3bc6b44edc4ee1e303a8c77ab2a706108b8baf6338afafd",
+          "bytes": 573792,
+          "role": "volume",
+          "expected": {
+            "dims": [
+              64,
+              64,
+              35,
+              2
+            ],
+            "elementType": "int16",
+            "spacing": [
+              3.25,
+              3.25,
+              3.5999999046325684,
+              3.0
+            ],
+            "affine": [
+              [
+                -3.25,
+                3.250000038259134e-16,
+                -3.8879768499760497e-17,
+                104.0
+              ],
+              [
+                3.250000038259134e-16,
+                3.2309906482696533,
+                -0.38879767060279846,
+                -58.68431091308594
+              ],
+              [
+                0.0,
+                0.3509978950023651,
+                3.5789432525634766,
+                -84.79803466796875
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "voxelCount": 286720,
+            "voxelSha256": "a0a7ca717725de35096aaaa53a7c6fdc1eb547ef2f516170951bc2dc2eafdb54",
+            "format": "nifti-1",
+            "textHex": {
+              "descrip": "54453d33303b54696d653d3133343933352e3330353b70686173653d31",
+              "aux_file": "",
+              "intent_name": "",
+              "magic": "6e2b31",
+              "db_name": "",
+              "data_type": ""
+            },
+            "sformCode": 1,
+            "qformCode": 1,
+            "sclSlope": null,
+            "extensionCodes": []
+          }
+        }
+      ]
+    }
+  ],
+  "independent_readers": {
+    "nibabel": "5.5.0",
+    "pynrrd": "1.1.3",
+    "SimpleITK": "2.5.7",
+    "numpy": "2.5.4"
+  }
+}

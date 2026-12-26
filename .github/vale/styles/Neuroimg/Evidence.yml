@@ -1,0 +1,9 @@
+# "Evidence" is vague. Say what the result is (a check, a report,
+# a test, a hash, a record).
+extends: existence
+message: "Evidence '%s': say what it is (check, report, test, hash, record)."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bevidence\b'

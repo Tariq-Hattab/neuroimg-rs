@@ -1,0 +1,163 @@
+# SPDX-FileCopyrightText: 2026 Tariq Hattab
+# SPDX-FileContributor: Tariq Hattab
+# SPDX-License-Identifier: MIT OR Apache-2.0
+
+version = 1
+
+# Source files carry their own headers. These entries cover metadata, documents and data.
+
+[[annotations]]
+path = [
+    ".github/config/.clang-format",
+    ".editorconfig",
+    ".gitattributes",
+    ".gitignore",
+    ".github/config/deny.toml",
+    ".github/config/neuroimg.dic",
+    ".github/config/spellcheck.toml",
+    ".github/config/typos.toml",
+    ".github/vale/styles/config/vocabularies/Neuroimg/accept.txt",
+    "Cargo.lock",
+    "Cargo.toml",
+    "Cargo.toml.orig",
+    ".cargo_vcs_info.json",
+    ".github/config/clippy.toml",
+    ".github/CONTRIBUTING.md",
+    ".github/release-please-config.json",
+    ".github/release-please-manifest.json",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "CHANGELOG.md",
+    ".github/NOTICE.md",
+    "README.md",
+    "test_data/reference/**",
+    "test_data/volume-lock.json",
+]
+SPDX-FileCopyrightText = "2026 Tariq Hattab"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+# See .github/NOTICE.md and the pinned license records under test_data/licenses.
+
+[[annotations]]
+path = [
+    "test_data/vendor/volume/nibabel/**",
+    "test_data/licenses/nibabel-copying.txt",
+]
+SPDX-FileCopyrightText = "NiBabel contributors (see test_data/licenses/nibabel-copying.txt)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "test_data/vendor/volume/pynrrd/**",
+    "test_data/licenses/pynrrd-license.txt",
+]
+SPDX-FileCopyrightText = "2012 Maarten H. Everts and contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "test_data/vendor/volume/itk/**",
+    "test_data/licenses/itk-license.txt",
+    "test_data/licenses/itk-notice.txt",
+]
+SPDX-FileCopyrightText = [
+    "1999-2019 Insight Software Consortium",
+    "2020-present NumFOCUS",
+]
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+    "test_data/vendor/volume/dcm_qa/**",
+    "test_data/licenses/dcm-qa-bsd-2-clause.txt",
+]
+SPDX-FileCopyrightText = "2018 Chris Rorden and Michael Harms"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = "test_data/licenses/dcm-qa-image-attribution.txt"
+SPDX-FileCopyrightText = "2026 Tariq Hattab"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+# Vale rules and configuration follow the credits in .github/vale/LICENSE-THIRD-PARTY.txt.
+
+[[annotations]]
+path = [
+    ".github/vale/styles/Neuroimg/Acceptance.yml",
+    ".github/vale/styles/Neuroimg/Acronyms.yml",
+    ".github/vale/styles/Neuroimg/Artifact.yml",
+    ".github/vale/styles/Neuroimg/CommentBecause.yml",
+    ".github/vale/styles/Neuroimg/CommitSubject.yml",
+    ".github/vale/styles/Neuroimg/Conformance.yml",
+    ".github/vale/styles/Neuroimg/Corpus.yml",
+    ".github/vale/styles/Neuroimg/DoubleHyphen.yml",
+    ".github/vale/styles/Neuroimg/EmptyEmphasis.yml",
+    ".github/vale/styles/Neuroimg/Evidence.yml",
+    ".github/vale/styles/Neuroimg/Fixture.yml",
+    ".github/vale/styles/Neuroimg/History.yml",
+    ".github/vale/styles/Neuroimg/Owner.yml",
+    ".github/vale/styles/Neuroimg/Preflight.yml",
+    ".github/vale/styles/Neuroimg/SentenceLength.yml",
+    ".github/vale/styles/Neuroimg/Smoke.yml",
+]
+SPDX-FileCopyrightText = "2026 Tariq Hattab"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+[[annotations]]
+path = [
+    ".github/vale/styles/Neuroimg/Anthropomorphism.yml",
+    ".github/vale/styles/Neuroimg/NegativeParallelism.yml",
+    ".github/vale/styles/Neuroimg/Overused.yml",
+]
+SPDX-FileCopyrightText = [
+    "2026 The hdf5-pure Authors",
+    "2026 Grant Mercer",
+]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    ".github/vale/styles/Neuroimg/CommitBodyLength.yml",
+    ".github/vale/styles/Neuroimg/CommitCoauthorAddress.yml",
+    ".github/vale/styles/Neuroimg/CommitSubjectBlankLine.yml",
+    ".github/vale/styles/Neuroimg/CommitSubjectLength.yml",
+    ".github/vale/styles/Neuroimg/ConditionAsNounPhrase.yml",
+    ".github/vale/styles/Neuroimg/Contrastive.yml",
+    ".github/vale/styles/Neuroimg/Conversational.yml",
+    ".github/vale/styles/Neuroimg/Judgment.yml",
+    ".github/vale/styles/Neuroimg/Names.yml",
+    ".github/vale/styles/Neuroimg/NegatedAction.yml",
+    ".github/vale/styles/Neuroimg/ReducedNegativeClause.yml",
+    ".github/vale/styles/Neuroimg/Refuse.yml",
+    ".github/vale/styles/Neuroimg/Semicolon.yml",
+]
+SPDX-FileCopyrightText = "2026 The hdf5-pure Authors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    ".github/vale/styles/Neuroimg/CommitSubjectMood.yml",
+    ".github/vale/styles/Neuroimg/CommitTrailer.yml",
+    ".github/vale/styles/Neuroimg/CommitTrailerCase.yml",
+    ".github/vale/styles/Neuroimg/Dash.yml",
+    ".github/config/lychee.toml",
+    ".github/config/vale.ini",
+]
+SPDX-FileCopyrightText = [
+    "2026 The hdf5-pure Authors",
+    "2026 Tariq Hattab",
+]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/vale/styles/Neuroimg/Metaphor.yml"
+SPDX-FileCopyrightText = [
+    "2026 Grant Mercer",
+    "2026 Tariq Hattab",
+]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/vale/styles/Slop/**"
+SPDX-FileCopyrightText = "2026 Grant Mercer"
+SPDX-License-Identifier = "MIT"

@@ -1,0 +1,9 @@
+# "Acceptance" leaves the check unstated. Say what the test runs and what
+# it confirms (the decoded samples match the source).
+extends: existence
+message: "Acceptance '%s': say what the check runs and what it confirms."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\baccept(?:ance|ances)\b'

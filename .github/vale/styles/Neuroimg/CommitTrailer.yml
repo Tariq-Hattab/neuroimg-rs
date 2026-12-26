@@ -1,0 +1,12 @@
+# Adapted from hdf5-pure .vale/styles/Hdf5Pure/CommitTrailer.yml (MIT OR Apache-2.0).
+# Accepted trailers: people, Conventional Commits' BREAKING CHANGE,
+# and Closes, Fixes, Resolves or Refs with an issue number or URL.
+extends: existence
+message: "Commit trailer: '%s'. Accepted: Signed-off-by, Co-authored-by, Reviewed-by, Tested-by, Acked-by, BREAKING CHANGE, and Closes, Fixes, Resolves or Refs followed by #N or an issue URL."
+level: error
+scope: raw
+nonword: true
+tokens:
+  - '(?m)^(?!(?i:Co-authored-by|Signed-off-by|Reviewed-by|Tested-by|Acked-by|BREAKING-CHANGE):\s)[A-Z][A-Za-z]*(?:-[A-Za-z]+)+:\s'
+  - '(?<=\n)(?:Closes|Fixes|Resolves|Refs)(?!:?[ \t]+(?:#\d+(?:,[ \t]*#\d+)*|https://github\.com/[\w.-]+/[\w.-]+/(?:issues|pull)/\d+)[ \t]*(?:\n|\z))'
+  - '(?<=\n)(?i:Link|Bug|Issue|Ticket|See|Ref|Reference|Related|Relates|Close|Closed|Fix|Fixed|Resolve|Resolved):\s'

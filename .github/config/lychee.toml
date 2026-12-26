@@ -1,0 +1,6 @@
+# Checks links between files, run through scripts/prose_lint.py (lychee 0.24.2, pinned there).
+# Adapted from hdf5-pure lychee.toml (MIT OR Apache-2.0).
+no_progress = true
+
+# Anchors are checked too.
+include_fragments = "full"

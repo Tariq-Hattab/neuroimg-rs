@@ -1,0 +1,7 @@
+# A code comment states the rule. The reason goes in the changelog or the docs.
+extends: existence
+message: "'%s' in a code comment: state the rule. The background goes elsewhere."
+level: error
+ignorecase: true
+tokens:
+  - because

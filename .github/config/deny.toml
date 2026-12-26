@@ -1,0 +1,50 @@
+# Dependency policy.
+
+[graph]
+all-features = true
+targets = [
+    "x86_64-pc-windows-msvc",
+    "x86_64-unknown-linux-gnu",
+    "x86_64-apple-darwin",
+    "aarch64-apple-darwin",
+]
+
+[licenses]
+# The licenses that the packages in Cargo.lock need. Review a new license before adding it.
+allow = [
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "MIT",
+    "Unicode-3.0",
+    "Zlib",
+    "bzip2-1.0.6",
+]
+confidence-threshold = 0.8
+
+[advisories]
+yanked = "deny"
+unmaintained = "workspace"
+unsound = "all"
+ignore = []
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+allow-wildcard-paths = false
+highlight = "simplest-path"
+workspace-default-features = "allow"
+external-default-features = "allow"
+# Malicious releases: https://blog.rust-lang.org/2026/08/20/supply-chain-attack-on-arrayref/
+deny = [
+    { crate = "proc-macro1", reason = "typosquat that runs a remote payload at build time" },
+    { crate = "arrayref@0.3.10", reason = "published from a compromised account with proc-macro1" },
+    { crate = "internment@0.8.7", reason = "published from a compromised account with proc-macro1" },
+    { crate = "append-only-vec@0.1.9", reason = "published from a compromised account with proc-macro1" },
+]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

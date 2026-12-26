@@ -1,0 +1,9 @@
+# Adapted from hdf5-pure .vale/styles/Hdf5Pure/CommitTrailerCase.yml (MIT OR Apache-2.0).
+# A known trailer in another casing, such as Co-Authored-By.
+extends: existence
+message: "Trailer '%s': write it as Co-authored-by, Signed-off-by, Reviewed-by, Tested-by or Acked-by."
+level: error
+scope: raw
+nonword: true
+tokens:
+  - '(?m)^(?!(?:Co-authored-by|Signed-off-by|Reviewed-by|Tested-by|Acked-by):)(?i:Co-authored-by|Signed-off-by|Reviewed-by|Tested-by|Acked-by):'

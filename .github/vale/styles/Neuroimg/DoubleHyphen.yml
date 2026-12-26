@@ -1,0 +1,7 @@
+# A spaced double hyphen between words is an em dash typed in ASCII.
+extends: existence
+message: "Spaced '--' between words is an em dash: use a colon, a comma or a new sentence."
+level: warning
+nonword: true
+tokens:
+  - '[A-Za-z,.)] -- [A-Za-z(]'

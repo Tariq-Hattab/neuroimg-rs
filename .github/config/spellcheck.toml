@@ -1,0 +1,37 @@
+# Settings for cargo-spellcheck. The spelling workflow runs it over doc strings and comments, with
+# only the Hunspell check.
+
+# Check plain // comments as well as doc strings.
+dev_comments = true
+skip_readme = false
+
+[Hunspell]
+lang = "en_US"
+# The folders that hold the dictionaries. "." is the folder of this file. CI
+# installs the en_US dictionary from the hunspell-en-us package in the other.
+search_dirs = [".", "/usr/share/hunspell"]
+# Project words: format terms, library names and acronyms.
+extra_dictionaries = ["neuroimg.dic"]
+skip_os_lookups = false
+# Without the CI dictionary, the copy built into cargo-spellcheck is used.
+use_builtin = true
+
+[Hunspell.quirks]
+# A word that matches a pattern with no capture group is accepted. A capture
+# group is checked as a word of its own.
+transform_regex = [
+    # A word that holds a digit or `_` is a number or a name from
+    # code, such as 0x1F, u64 or vox_offset.
+    "^[A-Za-z0-9_]*[0-9_][A-Za-z0-9_]*$",
+    # A power of two, such as 2^32.
+    "^2\\^[0-9a-z]+$",
+    # A version or section number, such as 3.0.1.
+    "^[A-Z0-9]+(?:\\.[0-9]+)+$",
+    # Symbols from formulas, paths and JSON.
+    "^[=+<>%~{}]+$",
+    # A possessive. The word before 's is checked.
+    "^(.+)'s$",
+]
+allow_concatenation = false
+allow_dashes = false
+check_footnote_references = false

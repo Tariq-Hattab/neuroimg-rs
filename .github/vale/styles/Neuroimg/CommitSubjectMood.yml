@@ -1,0 +1,9 @@
+# Adapted from hdf5-pure .vale/styles/Hdf5Pure/CommitSubjectMood.yml (MIT OR Apache-2.0).
+# The description after the Conventional Commits prefix is imperative: add, fix, read.
+extends: existence
+message: "Commit subject '%s': the imperative, as in add, fix, read."
+level: error
+scope: raw
+nonword: true
+tokens:
+  - '\A[a-z]+(?:\([^)\n]*\))?!?: (?:added|adds|adding|fixed|fixes|fixing|updated|updates|updating|removed|removes|removing|changed|changes|changing|refactored|refactors|refactoring|implemented|implements|implementing|improved|improves|improving|moved|moves|moving|renamed|renames|renaming|reverted|reverts|reverting|bumped|bumps|bumping|merged|merges|merging|introduced|introduces|introducing|made|makes|making|replaced|replaces|replacing|deleted|deletes|deleting|created|creates|creating|dropped|drops|dropping|used|uses|using|allowed|allows|allowing|enabled|enables|enabling|disabled|disables|disabling|tested|tests|testing|documented|documents|documenting|cleaned|cleans|cleaning|supported|supports|supporting|handled|handles|handling|reworked|reworks|reworking|simplified|simplifies|simplifying|extended|extends|extending)\b'

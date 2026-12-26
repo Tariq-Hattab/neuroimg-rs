@@ -1,0 +1,38 @@
+# Every acronym is spelled out at its first use in a file, with the acronym
+# after it in brackets, such as "Nearly Raw Raster Data (NRRD)".
+# Vale reads a file one comment block or paragraph at a time. A use is
+# flagged when no block up to and including its own block defines it.
+# A plural such as "URLs" is not checked. The singular form is. A hyphenated
+# definition such as "(NIFTI-GZ)" defines each of its acronyms.
+# The rule ignores the project vocabulary, so a word listed there for the
+# spelling check still needs its definition here.
+extends: conditional
+message: "Spell out '%s' at its first use in this file, with the acronym in brackets after the full name."
+level: warning
+vocab: false
+first: '\b([A-Z][A-Z0-9]*[A-Z][A-Z0-9]*)\b'
+second: '\(([A-Z][A-Z0-9]*[A-Z][A-Z0-9]*)(?:-[0-9]+)?(?:-([A-Z][A-Z0-9]*[A-Z][A-Z0-9]*)(?:-[0-9]+)?)?(?:-([A-Z][A-Z0-9]*[A-Z][A-Z0-9]*)(?:-[0-9]+)?)?s?\)'
+exceptions:
+  # Terms a general reader already knows
+  - 'API'
+  - 'ASCII'
+  - 'CPU'
+  - 'HTML'
+  - 'HTTP'
+  - 'HTTPS'
+  - 'ID'
+  - 'JSON'
+  - 'OS'
+  - 'PATH'
+  - 'SHA'
+  - 'URL'
+  - 'UTC'
+  - 'UTF'
+  # Names of licenses and products
+  - 'GNU'
+  - 'MIT'
+  # Markers that open a Rust comment
+  - 'SAFETY'
+  - 'TODO'
+  # Names of characters
+  - 'NUL'

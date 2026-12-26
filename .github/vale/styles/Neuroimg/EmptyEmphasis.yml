@@ -1,0 +1,12 @@
+# "real" and "actual" add only emphasis: "the actual binary" is the binary.
+# Name what makes it different (built, installed, running) or drop the word.
+extends: existence
+message: "Empty emphasis '%s': drop it or name what it distinguishes."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  # The mathematical terms "real number" and "real part" stay.
+  - '\breal(?:ly)?\b(?!-|\s+(?:numbers?|parts?)\b)'
+  - '\bactual(?:ly)?\b'
+  - '\bgenuine(?:ly)?\b'

@@ -1,0 +1,10 @@
+# "Artifact" is vague. Say what the thing is (a file, a table, a sidecar,
+# an archive, an image). Code identifiers in backticks are not prose.
+# Keep it only for a signal artifact in an image.
+extends: existence
+message: "Artifact '%s': name the thing (file, table, sidecar, archive, image)."
+level: error
+ignorecase: true
+nonword: true
+tokens:
+  - '\bartifacts?\b'
